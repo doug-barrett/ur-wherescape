@@ -1,0 +1,771 @@
+echo Importing dss_current_day_details >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.dss_current_day_details" in "c:\dss_current_day_details.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing dss_fact_table >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.dss_fact_table" in "c:\dss_fact_table.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing dss_parameter >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.dss_parameter" in "c:\dss_parameter.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing dss_source_system >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.dss_source_system" in "c:\dss_source_system.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_agg_col >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_agg_col" in "c:\ws_agg_col.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_agg_col_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_agg_col_v" in "c:\ws_agg_col_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_agg_tab >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_agg_tab" in "c:\ws_agg_tab.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_agg_tab_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_agg_tab_v" in "c:\ws_agg_tab_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_app >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_app" in "c:\ws_app.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_app_obj >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_app_obj" in "c:\ws_app_obj.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_column_attributes >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_column_attributes" in "c:\ws_column_attributes.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_column_attributes_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_column_attributes_v" in "c:\ws_column_attributes_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_column_relationship >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_column_relationship" in "c:\ws_column_relationship.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_column_relationship_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_column_relationship_v" in "c:\ws_column_relationship_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_cube_db >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_cube_db" in "c:\ws_cube_db.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_cube_dim >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_cube_dim" in "c:\ws_cube_dim.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_cube_dim_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_cube_dim_v" in "c:\ws_cube_dim_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_cube_drill >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_cube_drill" in "c:\ws_cube_drill.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_cube_drill_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_cube_drill_v" in "c:\ws_cube_drill_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_cube_hie >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_cube_hie" in "c:\ws_cube_hie.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_cube_hie_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_cube_hie_v" in "c:\ws_cube_hie_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_cube_level >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_cube_level" in "c:\ws_cube_level.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_cube_level_member >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_cube_level_member" in "c:\ws_cube_level_member.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_cube_level_member_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_cube_level_member_v" in "c:\ws_cube_level_member_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_cube_level_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_cube_level_v" in "c:\ws_cube_level_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_cube_mea >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_cube_mea" in "c:\ws_cube_mea.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_cube_mea_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_cube_mea_v" in "c:\ws_cube_mea_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_cube_part >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_cube_part" in "c:\ws_cube_part.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_cube_part_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_cube_part_v" in "c:\ws_cube_part_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_cube_src >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_cube_src" in "c:\ws_cube_src.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_cube_tab >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_cube_tab" in "c:\ws_cube_tab.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_cube_tab_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_cube_tab_v" in "c:\ws_cube_tab_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_database_type_attributes >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_database_type_attributes" in "c:\ws_database_type_attributes.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_dbc_connect >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_dbc_connect" in "c:\ws_dbc_connect.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_dbc_connect_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_dbc_connect_v" in "c:\ws_dbc_connect_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_dbc_default_template >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_dbc_default_template" in "c:\ws_dbc_default_template.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_dbc_default_template_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_dbc_default_template_v" in "c:\ws_dbc_default_template_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_dbc_target >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_dbc_target" in "c:\ws_dbc_target.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_dbc_target_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_dbc_target_v" in "c:\ws_dbc_target_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_dim_col >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_dim_col" in "c:\ws_dim_col.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_dim_col_save >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_dim_col_save" in "c:\ws_dim_col_save.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_dim_col_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_dim_col_v" in "c:\ws_dim_col_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_dim_tab >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_dim_tab" in "c:\ws_dim_tab.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_dim_tab_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_dim_tab_v" in "c:\ws_dim_tab_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_doc_glossary >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_doc_glossary" in "c:\ws_doc_glossary.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_export_col >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_export_col" in "c:\ws_export_col.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_export_col_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_export_col_v" in "c:\ws_export_col_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_export_tab >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_export_tab" in "c:\ws_export_tab.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_export_tab_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_export_tab_v" in "c:\ws_export_tab_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_ext_prop_def >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_ext_prop_def" in "c:\ws_ext_prop_def.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_ext_prop_def_scope >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_ext_prop_def_scope" in "c:\ws_ext_prop_def_scope.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_ext_prop_scope >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_ext_prop_scope" in "c:\ws_ext_prop_scope.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_ext_prop_value >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_ext_prop_value" in "c:\ws_ext_prop_value.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_ext_prop_value_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_ext_prop_value_v" in "c:\ws_ext_prop_value_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_fact_col >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_fact_col" in "c:\ws_fact_col.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_fact_col_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_fact_col_v" in "c:\ws_fact_col_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_fact_kpi >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_fact_kpi" in "c:\ws_fact_kpi.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_fact_kpi_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_fact_kpi_v" in "c:\ws_fact_kpi_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_fact_tab >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_fact_tab" in "c:\ws_fact_tab.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_fact_tab_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_fact_tab_v" in "c:\ws_fact_tab_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_file_sequence >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_file_sequence" in "c:\ws_file_sequence.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_hie_header >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_hie_header" in "c:\ws_hie_header.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_hie_header_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_hie_header_v" in "c:\ws_hie_header_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_hie_link >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_hie_link" in "c:\ws_hie_link.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_hie_link_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_hie_link_v" in "c:\ws_hie_link_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_index_col >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_index_col" in "c:\ws_index_col.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_index_col_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_index_col_v" in "c:\ws_index_col_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_index_header >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_index_header" in "c:\ws_index_header.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_index_header_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_index_header_v" in "c:\ws_index_header_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_job_checkout >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_job_checkout" in "c:\ws_job_checkout.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_job_pro_map >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_job_pro_map" in "c:\ws_job_pro_map.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_join_col >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_join_col" in "c:\ws_join_col.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_join_col_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_join_col_v" in "c:\ws_join_col_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_join_tab >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_join_tab" in "c:\ws_join_tab.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_join_tab_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_join_tab_v" in "c:\ws_join_tab_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_language >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_language" in "c:\ws_language.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_language_trans >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_language_trans" in "c:\ws_language_trans.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_load_act >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_load_act" in "c:\ws_load_act.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_load_act_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_load_act_v" in "c:\ws_load_act_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_load_col >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_load_col" in "c:\ws_load_col.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_load_col_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_load_col_v" in "c:\ws_load_col_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_load_tab >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_load_tab" in "c:\ws_load_tab.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_load_tab_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_load_tab_v" in "c:\ws_load_tab_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_meta >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_meta" in "c:\ws_meta.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_meta_admin >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_meta_admin" in "c:\ws_meta_admin.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_meta_db_functions >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_meta_db_functions" in "c:\ws_meta_db_functions.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_meta_doc >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_meta_doc" in "c:\ws_meta_doc.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_meta_names >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_meta_names" in "c:\ws_meta_names.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_meta_tables >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_meta_tables" in "c:\ws_meta_tables.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_meta_wizard_name >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_meta_wizard_name" in "c:\ws_meta_wizard_name.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_meta_wizard_set >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_meta_wizard_set" in "c:\ws_meta_wizard_set.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_meta_wizard_type >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_meta_wizard_type" in "c:\ws_meta_wizard_type.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_normal_col >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_normal_col" in "c:\ws_normal_col.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_normal_col_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_normal_col_v" in "c:\ws_normal_col_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_normal_tab >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_normal_tab" in "c:\ws_normal_tab.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_normal_tab_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_normal_tab_v" in "c:\ws_normal_tab_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_obj_action >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_obj_action" in "c:\ws_obj_action.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_obj_checkout >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_obj_checkout" in "c:\ws_obj_checkout.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_obj_checkout_history >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_obj_checkout_history" in "c:\ws_obj_checkout_history.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_obj_group >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_obj_group" in "c:\ws_obj_group.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_obj_maps >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_obj_maps" in "c:\ws_obj_maps.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_obj_object >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_obj_object" in "c:\ws_obj_object.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_obj_pro_map >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_obj_pro_map" in "c:\ws_obj_pro_map.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_obj_project >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_obj_project" in "c:\ws_obj_project.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_obj_seq >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_obj_seq" in "c:\ws_obj_seq.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_obj_type >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_obj_type" in "c:\ws_obj_type.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_obj_versions >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_obj_versions" in "c:\ws_obj_versions.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_object_attributes >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_object_attributes" in "c:\ws_object_attributes.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_object_attributes_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_object_attributes_v" in "c:\ws_object_attributes_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_ods_col >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_ods_col" in "c:\ws_ods_col.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_ods_col_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_ods_col_v" in "c:\ws_ods_col_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_ods_tab >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_ods_tab" in "c:\ws_ods_tab.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_ods_tab_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_ods_tab_v" in "c:\ws_ods_tab_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_cube >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_cube" in "c:\ws_olap_cube.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_cube_act >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_cube_act" in "c:\ws_olap_cube_act.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_cube_act_drill >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_cube_act_drill" in "c:\ws_olap_cube_act_drill.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_cube_act_drill_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_cube_act_drill_v" in "c:\ws_olap_cube_act_drill_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_cube_act_par >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_cube_act_par" in "c:\ws_olap_cube_act_par.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_cube_act_par_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_cube_act_par_v" in "c:\ws_olap_cube_act_par_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_cube_act_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_cube_act_v" in "c:\ws_olap_cube_act_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_cube_calc >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_cube_calc" in "c:\ws_olap_cube_calc.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_cube_calc_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_cube_calc_v" in "c:\ws_olap_cube_calc_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_cube_dim >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_cube_dim" in "c:\ws_olap_cube_dim.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_cube_dim_att >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_cube_dim_att" in "c:\ws_olap_cube_dim_att.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_cube_dim_att_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_cube_dim_att_v" in "c:\ws_olap_cube_dim_att_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_cube_dim_hie >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_cube_dim_hie" in "c:\ws_olap_cube_dim_hie.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_cube_dim_hie_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_cube_dim_hie_v" in "c:\ws_olap_cube_dim_hie_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_cube_dim_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_cube_dim_v" in "c:\ws_olap_cube_dim_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_cube_kpi >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_cube_kpi" in "c:\ws_olap_cube_kpi.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_cube_kpi_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_cube_kpi_v" in "c:\ws_olap_cube_kpi_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_cube_mgp >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_cube_mgp" in "c:\ws_olap_cube_mgp.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_cube_mgp_mea >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_cube_mgp_mea" in "c:\ws_olap_cube_mgp_mea.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_cube_mgp_mea_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_cube_mgp_mea_v" in "c:\ws_olap_cube_mgp_mea_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_cube_mgp_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_cube_mgp_v" in "c:\ws_olap_cube_mgp_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_cube_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_cube_v" in "c:\ws_olap_cube_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_db >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_db" in "c:\ws_olap_db.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_db_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_db_v" in "c:\ws_olap_db_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_dim >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_dim" in "c:\ws_olap_dim.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_dim_att >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_dim_att" in "c:\ws_olap_dim_att.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_dim_att_rel >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_dim_att_rel" in "c:\ws_olap_dim_att_rel.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_dim_att_rel_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_dim_att_rel_v" in "c:\ws_olap_dim_att_rel_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_dim_att_src >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_dim_att_src" in "c:\ws_olap_dim_att_src.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_dim_att_src_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_dim_att_src_v" in "c:\ws_olap_dim_att_src_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_dim_att_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_dim_att_v" in "c:\ws_olap_dim_att_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_dim_hie >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_dim_hie" in "c:\ws_olap_dim_hie.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_dim_hie_level >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_dim_hie_level" in "c:\ws_olap_dim_hie_level.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_dim_hie_level_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_dim_hie_level_v" in "c:\ws_olap_dim_hie_level_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_dim_hie_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_dim_hie_v" in "c:\ws_olap_dim_hie_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_dim_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_dim_v" in "c:\ws_olap_dim_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_mgp >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_mgp" in "c:\ws_olap_mgp.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_mgp_dim >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_mgp_dim" in "c:\ws_olap_mgp_dim.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_mgp_dim_att >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_mgp_dim_att" in "c:\ws_olap_mgp_dim_att.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_mgp_dim_att_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_mgp_dim_att_v" in "c:\ws_olap_mgp_dim_att_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_mgp_dim_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_mgp_dim_v" in "c:\ws_olap_mgp_dim_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_mgp_mea >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_mgp_mea" in "c:\ws_olap_mgp_mea.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_mgp_mea_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_mgp_mea_v" in "c:\ws_olap_mgp_mea_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_mgp_part >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_mgp_part" in "c:\ws_olap_mgp_part.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_mgp_part_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_mgp_part_v" in "c:\ws_olap_mgp_part_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_mgp_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_mgp_v" in "c:\ws_olap_mgp_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_perspect >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_perspect" in "c:\ws_olap_perspect.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_perspect_obj >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_perspect_obj" in "c:\ws_olap_perspect_obj.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_perspect_obj_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_perspect_obj_v" in "c:\ws_olap_perspect_obj_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_perspect_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_perspect_v" in "c:\ws_olap_perspect_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_src >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_src" in "c:\ws_olap_src.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_src_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_src_v" in "c:\ws_olap_src_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_trans >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_trans" in "c:\ws_olap_trans.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_trans_obj >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_trans_obj" in "c:\ws_olap_trans_obj.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_trans_obj_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_trans_obj_v" in "c:\ws_olap_trans_obj_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_olap_trans_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_olap_trans_v" in "c:\ws_olap_trans_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_pro_gro_map >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_pro_gro_map" in "c:\ws_pro_gro_map.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_pro_header >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_pro_header" in "c:\ws_pro_header.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_pro_header_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_pro_header_v" in "c:\ws_pro_header_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_pro_line >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_pro_line" in "c:\ws_pro_line.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_pro_line_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_pro_line_v" in "c:\ws_pro_line_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_red_api_audit_log >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_red_api_audit_log" in "c:\ws_red_api_audit_log.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_rep_diagram >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_rep_diagram" in "c:\ws_rep_diagram.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_retro_col >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_retro_col" in "c:\ws_retro_col.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_retro_col_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_retro_col_v" in "c:\ws_retro_col_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_retro_tab >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_retro_tab" in "c:\ws_retro_tab.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_retro_tab_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_retro_tab_v" in "c:\ws_retro_tab_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_scr_header >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_scr_header" in "c:\ws_scr_header.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_scr_header_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_scr_header_v" in "c:\ws_scr_header_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_scr_line >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_scr_line" in "c:\ws_scr_line.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_scr_line_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_scr_line_v" in "c:\ws_scr_line_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_script_language >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_script_language" in "c:\ws_script_language.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_script_sequence >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_script_sequence" in "c:\ws_script_sequence.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_sec_pol_line >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_sec_pol_line" in "c:\ws_sec_pol_line.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_sec_pol_table >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_sec_pol_table" in "c:\ws_sec_pol_table.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_sec_pol_user >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_sec_pol_user" in "c:\ws_sec_pol_user.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_sec_policy >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_sec_policy" in "c:\ws_sec_policy.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_sec_role >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_sec_role" in "c:\ws_sec_role.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_sec_role_table >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_sec_role_table" in "c:\ws_sec_role_table.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_sec_role_user >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_sec_role_user" in "c:\ws_sec_role_user.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_sec_table >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_sec_table" in "c:\ws_sec_table.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_source_mapping_att >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_source_mapping_att" in "c:\ws_source_mapping_att.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_source_mapping_att_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_source_mapping_att_v" in "c:\ws_source_mapping_att_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_source_mapping_col >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_source_mapping_col" in "c:\ws_source_mapping_col.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_source_mapping_col_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_source_mapping_col_v" in "c:\ws_source_mapping_col_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_source_mapping_tab >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_source_mapping_tab" in "c:\ws_source_mapping_tab.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_source_mapping_tab_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_source_mapping_tab_v" in "c:\ws_source_mapping_tab_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_source_mapping_xat >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_source_mapping_xat" in "c:\ws_source_mapping_xat.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_source_mapping_xat_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_source_mapping_xat_v" in "c:\ws_source_mapping_xat_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_stage_col >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_stage_col" in "c:\ws_stage_col.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_stage_col_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_stage_col_v" in "c:\ws_stage_col_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_stage_tab >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_stage_tab" in "c:\ws_stage_tab.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_stage_tab_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_stage_tab_v" in "c:\ws_stage_tab_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_table_attributes >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_table_attributes" in "c:\ws_table_attributes.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_table_attributes_bkp >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_table_attributes_bkp" in "c:\ws_table_attributes_bkp.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_table_attributes_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_table_attributes_v" in "c:\ws_table_attributes_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_table_joins >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_table_joins" in "c:\ws_table_joins.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_tem_header >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_tem_header" in "c:\ws_tem_header.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_tem_header_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_tem_header_v" in "c:\ws_tem_header_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_tem_line >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_tem_line" in "c:\ws_tem_line.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_tem_line_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_tem_line_v" in "c:\ws_tem_line_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_tran_model >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_tran_model" in "c:\ws_tran_model.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_typ_act_map >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_typ_act_map" in "c:\ws_typ_act_map.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_ui_config >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_ui_config" in "c:\ws_ui_config.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_user_adm >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_user_adm" in "c:\ws_user_adm.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_user_login >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_user_login" in "c:\ws_user_login.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_user_work >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_user_work" in "c:\ws_user_work.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_user_work_sequence >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_user_work_sequence" in "c:\ws_user_work_sequence.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_version_sequence >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_version_sequence" in "c:\ws_version_sequence.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_view_col >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_view_col" in "c:\ws_view_col.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_view_col_bck >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_view_col_bck" in "c:\ws_view_col_bck.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_view_col_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_view_col_v" in "c:\ws_view_col_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_view_repl >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_view_repl" in "c:\ws_view_repl.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_view_repl_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_view_repl_v" in "c:\ws_view_repl_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_view_tab >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_view_tab" in "c:\ws_view_tab.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_view_tab_bck >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_view_tab_bck" in "c:\ws_view_tab_bck.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_view_tab_v >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_view_tab_v" in "c:\ws_view_tab_v.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_audit_log >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_audit_log" in "c:\ws_wrk_audit_log.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_dependency >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_dependency" in "c:\ws_wrk_dependency.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_dependency_run >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_dependency_run" in "c:\ws_wrk_dependency_run.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_error_log >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_error_log" in "c:\ws_wrk_error_log.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_job_ctrl >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_job_ctrl" in "c:\ws_wrk_job_ctrl.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_job_dependency >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_job_dependency" in "c:\ws_wrk_job_dependency.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_job_dependency_run >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_job_dependency_run" in "c:\ws_wrk_job_dependency_run.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_job_log >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_job_log" in "c:\ws_wrk_job_log.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_job_mon >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_job_mon" in "c:\ws_wrk_job_mon.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_job_publish >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_job_publish" in "c:\ws_wrk_job_publish.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_job_run >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_job_run" in "c:\ws_wrk_job_run.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_job_thread >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_job_thread" in "c:\ws_wrk_job_thread.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_mon_db >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_mon_db" in "c:\ws_wrk_mon_db.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_mon_job >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_mon_job" in "c:\ws_wrk_mon_job.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_mon_log >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_mon_log" in "c:\ws_wrk_mon_log.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_mon_notify >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_mon_notify" in "c:\ws_wrk_mon_notify.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_mon_run >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_mon_run" in "c:\ws_wrk_mon_run.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_mon_status >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_mon_status" in "c:\ws_wrk_mon_status.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_msg_type >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_msg_type" in "c:\ws_wrk_msg_type.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_scheduler >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_scheduler" in "c:\ws_wrk_scheduler.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_sequence >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_sequence" in "c:\ws_wrk_sequence.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_tab_publish >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_tab_publish" in "c:\ws_wrk_tab_publish.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_task_ctrl >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_task_ctrl" in "c:\ws_wrk_task_ctrl.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_task_log >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_task_log" in "c:\ws_wrk_task_log.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_task_run >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_task_run" in "c:\ws_wrk_task_run.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_task_scr_hdr >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_task_scr_hdr" in "c:\ws_wrk_task_scr_hdr.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
+echo Importing ws_wrk_task_scr_line >>"c:\wsl_bcp_in.log"
+bcp "_DATABASE_.dbo.ws_wrk_task_scr_line" in "c:\ws_wrk_task_scr_line.bcp" -q -n -E -S _SERVERNAME_ -U _USERNAME_ -P "_PASSWORD_" -e "c:\wsl_bcp_in.err" >> "c:\wsl_bcp_in.log" 2>&1
+type "c:\wsl_bcp_in.err" >>"c:\wsl_bcp_in.log"
